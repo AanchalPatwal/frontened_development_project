@@ -21,6 +21,8 @@ Contact Page
 Purpose
 The purpose of this repository is to improve my frontend development skills through practical projects and hands-on learning.
 
+Website deployment configuration updated.
+
 
 Author
 Aanchal Patwal
